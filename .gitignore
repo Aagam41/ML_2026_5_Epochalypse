@@ -10,6 +10,8 @@ venv/
 *.zip
 *.mp4
 !results/videos/*.mp4
+!results/videos/baseline/*.mp4
+!results/videos/final/*.mp4
 dataset/
 data/
 *.csv
