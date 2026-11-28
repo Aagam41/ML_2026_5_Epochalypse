@@ -22,8 +22,8 @@ Tracking metrics are reported per sequence and overall (HOTA, DetA, AssA, MOTA, 
 
 A few representative clips from the experiments:
 
-- `demo_2.mp4`, `demo_137.mp4` — end-to-end tracking demos.
-- `uav0000305_00000_v.mp4` — per-sequence tracking output.
+- `tracking_demo_run2.mp4`, `tracking_demo_run137.mp4` — end-to-end tracking demos.
+- `tracking_output_uav0000305.mp4` — per-sequence tracking output.
 
 The full set of UAV sequence videos is large and kept locally.
 
