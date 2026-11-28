@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Model weights & datasets
+*.pt
+*.pth
+*.zip
+*.mp4
+dataset/
+data/
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
