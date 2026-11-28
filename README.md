@@ -18,6 +18,15 @@ Code, model weights, datasets, and large video files are intentionally excluded.
 
 Tracking metrics are reported per sequence and overall (HOTA, DetA, AssA, MOTA, IDF1, ID switches, MT/PT/ML, Fragments) in `results/metrics/`. The end-semester report contains the full analysis and comparisons.
 
+## Demo videos (`results/videos/`)
+
+A few representative clips from the experiments:
+
+- `demo_2.mp4`, `demo_137.mp4` — end-to-end tracking demos.
+- `uav0000305_00000_v.mp4` — per-sequence tracking output.
+
+The full set of UAV sequence videos is large and kept locally.
+
 ## Reports
 
 - `results/reports/mid_sem/` — mid-semester report + presentation.

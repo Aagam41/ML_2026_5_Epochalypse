@@ -9,6 +9,7 @@ venv/
 *.pth
 *.zip
 *.mp4
+!results/videos/*.mp4
 dataset/
 data/
 *.csv
