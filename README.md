@@ -42,5 +42,5 @@ The experiments build on the VisDrone MOT dataset and a classical-ML feature-evo
 See `LICENSE` (inherited from the original project). Code released for academic/research use. VisDrone data is governed by its own license.
 
 ## Authors
-Aagam Sheth
-Mahima Parekh
+- Aagam Sheth
+- Mahima Parekh
